@@ -11,10 +11,6 @@ I ship through **[Terra, a Hackclub YSWS program](https://terra.hackclub.com)**:
 - Learning Rust, one borrowed value at a time
 - Building a game from scratch: tile maps, collision, raycasting, eventually light propagation
 
-## interest
-
-- Rust ( idk I just like the language )
-
 ## The setup
 
 CachyOS daily driver, fish shell, Podman over Docker, Brave over whatever Chrome became. I care about privacy more than is probably reasonable, Proton everything, encrypted everything, suspicious of anything that "just works" by quietly collecting data.
